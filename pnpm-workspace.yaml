@@ -53,7 +53,7 @@ catalogs:
     "@react-router/dev": "7.14.2"
     "@react-router/node": "7.14.2"
     "@react-router/serve": "7.14.2"
-    "react-router": "7.14.2"
+    "react-router": "7.15.0"
 
   tailwindcss:
     "@tailwindcss/vite": "4.2.4"
